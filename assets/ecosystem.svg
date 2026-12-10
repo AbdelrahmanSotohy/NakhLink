@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="958" height="718" rx="20" fill="#FBFDFB" stroke="#DCE8E0" stroke-width="2"/>
+  <text x="480" y="46" text-anchor="middle" font-size="17" letter-spacing="5" fill="#5E7366">HARDWARE FAMILY</text>
+  <text x="480" y="700" text-anchor="middle" font-size="17" letter-spacing="5" fill="#5E7366">DIGITAL SERVICES</text>
+
+  <!-- connectors -->
+  <g stroke="#6FBF8E" stroke-width="3" stroke-dasharray="9 7" fill="none">
+    <path d="M165 200 L330 300"/><path d="M480 200 L480 290"/><path d="M795 200 L630 300"/>
+    <path d="M165 520 L330 425"/><path d="M480 520 L480 435"/><path d="M795 520 L630 425"/>
+  </g>
+
+  <!-- hardware cards -->
+  <g>
+    <rect x="40" y="70" width="250" height="130" rx="18" fill="#EAF4EE" stroke="#2E7D4F" stroke-width="2.5"/>
+    <path d="M165 84 C 165 84, 155 97, 155 104 a10 10 0 0 0 20 0 C 175 97, 165 84, 165 84 Z" fill="#3A8DDE"/>
+    <text x="165" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#14281D">NakhLink AQUA</text>
+    <text x="165" y="176" text-anchor="middle" font-size="17" fill="#33473B">Water management</text>
+
+    <rect x="355" y="70" width="250" height="130" rx="18" fill="#EAF4EE" stroke="#2E7D4F" stroke-width="2.5"/>
+    <g transform="translate(468 86)"><rect width="24" height="6" rx="2" fill="#7CB342"/><rect y="8" width="24" height="6" rx="2" fill="#A1887F"/><rect y="16" width="24" height="6" rx="2" fill="#795548"/></g>
+    <text x="480" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#14281D">NakhLink TERRA</text>
+    <text x="480" y="176" text-anchor="middle" font-size="17" fill="#33473B">Planting suitability</text>
+
+    <rect x="670" y="70" width="250" height="130" rx="18" fill="#EAF4EE" stroke="#2E7D4F" stroke-width="2.5"/>
+    <path d="M795 82 L808 86 L808 98 C 808 106, 802 112, 795 115 C 788 112, 782 106, 782 98 L782 86 Z" fill="#C0392B"/>
+    <path d="M789 99 l4 4 l8 -9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="795" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#14281D">NakhLink GUARD</text>
+    <text x="795" y="176" text-anchor="middle" font-size="17" fill="#33473B">Palm protection</text>
+  </g>
+
+  <!-- center app -->
+  <rect x="300" y="270" width="360" height="190" rx="30" fill="#DDEEE3" stroke="#2E7D4F" stroke-width="4"/>
+  <g transform="translate(480 330)">
+    <path d="M0 0 C 2 -14, 3 -26, 1 -40" stroke="#6D4C41" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <g stroke="#43A047" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M1 -40 C -8 -48, -20 -48, -28 -38"/><path d="M1 -40 C 10 -49, 22 -48, 29 -37"/>
+      <path d="M1 -40 C -6 -54, -16 -58, -24 -57"/><path d="M1 -40 C 8 -55, 17 -58, 25 -56"/>
+    </g>
+  </g>
+  <text x="480" y="382" text-anchor="middle" font-size="44" font-weight="800" fill="#10241A">NakhLink</text>
+  <text x="480" y="415" text-anchor="middle" font-size="21" fill="#22382B">Central mobile application</text>
+  <text x="480" y="443" text-anchor="middle" font-size="16" fill="#3C5446">Monitor · Analyze · Manage</text>
+
+  <!-- digital services -->
+  <g>
+    <rect x="40" y="520" width="250" height="130" rx="18" fill="#F3F8F5" stroke="#2E7D4F" stroke-width="2.5"/>
+    <text x="165" y="578" text-anchor="middle" font-size="22" font-weight="700" fill="#14281D">NakhLink Vision</text>
+    <text x="165" y="610" text-anchor="middle" font-size="17" fill="#33473B">AI image analysis</text>
+
+    <rect x="355" y="520" width="250" height="130" rx="18" fill="#F3F8F5" stroke="#2E7D4F" stroke-width="2.5"/>
+    <text x="480" y="578" text-anchor="middle" font-size="22" font-weight="700" fill="#14281D">NakhLink Academy</text>
+    <text x="480" y="610" text-anchor="middle" font-size="17" fill="#33473B">Learning &amp; support</text>
+
+    <rect x="670" y="520" width="250" height="130" rx="18" fill="#F3F8F5" stroke="#2E7D4F" stroke-width="2.5"/>
+    <text x="795" y="578" text-anchor="middle" font-size="22" font-weight="700" fill="#14281D">NakhLink Market</text>
+    <text x="795" y="610" text-anchor="middle" font-size="17" fill="#33473B">Direct crop sales</text>
+  </g>
+</svg>

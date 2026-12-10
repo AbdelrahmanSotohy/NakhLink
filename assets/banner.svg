@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123524"/>
+      <stop offset="0.55" stop-color="#1F5136"/>
+      <stop offset="1" stop-color="#2E7D4F"/>
+    </linearGradient>
+    <linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9B26A"/>
+      <stop offset="1" stop-color="#B98B3E"/>
+    </linearGradient>
+    <g id="palm">
+      <path d="M0 0 C 4 -40, 6 -80, 2 -130" stroke="#0E2A1C" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <g stroke="#0E2A1C" stroke-width="7" fill="none" stroke-linecap="round">
+        <path d="M2 -130 C -20 -150, -50 -150, -75 -125"/>
+        <path d="M2 -130 C 25 -152, 55 -150, 78 -122"/>
+        <path d="M2 -130 C -15 -165, -40 -180, -62 -178"/>
+        <path d="M2 -130 C 18 -168, 42 -180, 64 -176"/>
+        <path d="M2 -130 C 0 -160, 4 -180, 8 -195"/>
+        <path d="M2 -130 C -30 -132, -55 -115, -68 -92"/>
+        <path d="M2 -130 C 32 -130, 58 -112, 70 -90"/>
+      </g>
+      <circle cx="-6" cy="-118" r="5" fill="#C9A24B"/>
+      <circle cx="6" cy="-116" r="5" fill="#C9A24B"/>
+      <circle cx="0" cy="-108" r="5" fill="#C9A24B"/>
+    </g>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#sky)"/>
+  <!-- network dots -->
+  <g fill="#7FD1A0" opacity="0.35">
+    <circle cx="760" cy="60" r="4"/><circle cx="840" cy="95" r="4"/><circle cx="930" cy="55" r="4"/>
+    <circle cx="1010" cy="110" r="4"/><circle cx="1100" cy="70" r="4"/>
+  </g>
+  <g stroke="#7FD1A0" stroke-width="1.5" opacity="0.3" fill="none">
+    <path d="M760 60 L840 95 L930 55 L1010 110 L1100 70"/>
+    <path d="M840 95 L1010 110"/>
+  </g>
+  <path d="M0 270 C 200 230, 380 250, 560 262 C 760 276, 960 228, 1200 250 L1200 302 Q1200 320 1182 320 L18 320 Q0 320 0 302 Z" fill="url(#dune)"/>
+  <use href="#palm" transform="translate(860 262) scale(0.9)"/>
+  <use href="#palm" transform="translate(990 252) scale(1.15)"/>
+  <use href="#palm" transform="translate(1110 258) scale(0.75)"/>
+  <text x="70" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" fill="#FFFFFF" letter-spacing="1">Nakh<tspan fill="#C9E8B8">Link</tspan></text>
+  <text x="74" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#E6F2EA">A smart agricultural ecosystem for date palm farmers in Al Dhafra</text>
+  <text x="74" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#B7D9C4" letter-spacing="3">MONITOR · PROTECT · MANAGE · SUSTAIN</text>
+</svg>
