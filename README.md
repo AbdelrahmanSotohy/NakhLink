@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-proposal%20%2F%20MVP%20in%20progress-2E7D4F?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/status-app%20live%20%C2%B7%20hardware%20next-2E7D4F?style=for-the-badge" alt="Status">
   <img src="https://img.shields.io/badge/region-Al%20Dhafra%2C%20UAE-C9A24B?style=for-the-badge" alt="Region">
   <img src="https://img.shields.io/badge/focus-date%20palm%20farming-1F5136?style=for-the-badge" alt="Focus">
 </p>
@@ -29,16 +29,17 @@
 3. [Our solution: the NakhLink ecosystem](#-our-solution-the-nakhlink-ecosystem)
 4. [Hardware family](#-hardware-family)
 5. [The NakhLink app](#-the-nakhlink-app)
-6. [System architecture](#%EF%B8%8F-system-architecture)
-7. [How it works: example flows](#-how-it-works-example-flows)
-8. [Problem → solution map](#-problem--solution-map)
-9. [Development plan](#%EF%B8%8F-development-plan)
-10. [MVP scope](#-mvp-scope)
-11. [Measuring impact](#-measuring-impact)
-12. [Risks and constraints](#%EF%B8%8F-risks-and-constraints)
-13. [Beyond date palms](#-beyond-date-palms)
-14. [Repository structure](#-repository-structure)
-15. [Team](#-team)
+6. [App prototype: try it now](#-app-prototype-try-it-now)
+7. [System architecture](#%EF%B8%8F-system-architecture)
+8. [How it works: example flows](#-how-it-works-example-flows)
+9. [Problem → solution map](#-problem--solution-map)
+10. [Development plan](#%EF%B8%8F-development-plan)
+11. [MVP scope](#-mvp-scope)
+12. [Measuring impact](#-measuring-impact)
+13. [Risks and constraints](#%EF%B8%8F-risks-and-constraints)
+14. [Beyond date palms](#-beyond-date-palms)
+15. [Repository structure](#-repository-structure)
+16. [Team](#-team)
 
 ---
 
@@ -135,6 +136,67 @@ The app is the heart of the ecosystem: **one place to see, understand and act**.
 | 🎓 **NakhLink Academy** | Learning & support | Educational resources and guidance for beginners entering agriculture |
 | 🛒 **NakhLink Market** | Direct crop sales | A marketplace connecting farmers directly with customers |
 | 💧 **Smart water** | Water management | Intelligent water management features built on AQUA data |
+
+---
+
+## 📲 App prototype: try it now
+
+The software side of NakhLink is working today. The [`app/`](app) folder holds the mobile app in **English and Arabic**. It has a **device simulator** that stands in for AQUA, TERRA and GUARD until the hardware is ready, and a **shared backend** for the Market and the Vision dataset.
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/home.png" width="200" alt="Home screen"><br><sub><b>Home</b>: farm health and live modules</sub></td>
+    <td align="center"><img src="assets/screenshots/farm-map.png" width="200" alt="Farm map"><br><sub><b>Farm map</b>: palm flagged by GUARD</sub></td>
+    <td align="center"><img src="assets/screenshots/alert.png" width="200" alt="Alert details"><br><sub><b>Alert</b>: recommended actions</sub></td>
+    <td align="center"><img src="assets/screenshots/water.png" width="200" alt="AQUA water management"><br><sub><b>AQUA</b>: water quality and distribution</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/terra.png" width="200" alt="TERRA suitability"><br><sub><b>TERRA</b>: FAO-based suitability</sub></td>
+    <td align="center"><img src="assets/screenshots/vision.png" width="200" alt="Vision analysis"><br><sub><b>Vision</b>: AI analysis and dataset</sub></td>
+    <td align="center"><img src="assets/screenshots/academy.png" width="200" alt="Academy"><br><sub><b>Academy</b>: 6 courses, 14 lessons</sub></td>
+    <td align="center"><img src="assets/screenshots/market.png" width="200" alt="Market"><br><sub><b>Market</b>: real UAE prices</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/home-ar.png" width="200" alt="Home in Arabic"><br><sub><b>العربية</b>: الرئيسية</sub></td>
+    <td align="center"><img src="assets/screenshots/market-ar.png" width="200" alt="Market in Arabic"><br><sub><b>العربية</b>: السوق</sub></td>
+    <td align="center"><img src="assets/screenshots/lesson-ar.png" width="200" alt="Lesson in Arabic"><br><sub><b>العربية</b>: الأكاديمية</sub></td>
+    <td></td>
+  </tr>
+</table>
+
+### What works today
+
+| Feature | Status |
+|---|---|
+| 🌐 Full **Arabic and English** with right-to-left layout | ✅ Every screen, alert and lesson |
+| 🏠 Dashboard, 🗺️ farm map, 📊 device pages with 24 h charts | ✅ Working (simulated device data) |
+| 🔔 Intelligent alerts with recommended actions | ✅ Rule engine; **salinity and pH limits based on FAO data** |
+| 🧪 Demo scenarios: weevil, leak, salinity, low tank, blocked line, offline device | ✅ Working |
+| 👤 Accounts | ✅ Sign-in on the Claude link; profile and course progress saved per person |
+| 🛒 Market: listings with **real photos**, order requests, orders | ✅ **Shared live** on the Claude link |
+| 💰 UAE price guide with sources | ✅ Real 2025–2026 prices (Khalas, Barhi, Khenaizi, Fard, Lulu, Dabbas) |
+| 📷 Vision: palm health and date variety analysis | ✅ **Real AI analysis** on the Claude link; simulated elsewhere |
+| 🏷️ Vision training dataset: farmers label photos for our own model | ✅ Shared on the Claude link |
+| 🎓 Academy: 6 courses, 14 lessons, in both languages | ✅ Sourced from FAO and ADAFSA; [expert review pending](docs/expert-review.md) |
+| 📶 Offline use and 🔔 phone notifications | ✅ When installed from GitHub Pages |
+| ✅ Automated tests (simulator, alert rules, translations, prices) | ✅ 16 tests: `npm test` |
+| 🛡️ **GUARD scanner**: real device, Fast (2 min) or Thorough (15 min) acoustic scan with an 80% evidence rule, live progress, tree history | ✅ Firmware + app over **USB only** (no Wi-Fi, Bluetooth, internet or accounts) |
+| 📡 AQUA and TERRA device connection | ⏳ Waiting for hardware (Stage 2) |
+
+### Two ways to run it
+
+| | Claude link (shared) | GitHub Pages or file (offline) |
+|---|---|---|
+| How | Open the team's NakhLink Claude link | Open `app/index.html`, or publish with GitHub Pages |
+| Accounts and shared Market | ✅ | ❌ Saved on one device |
+| Real AI Vision | ✅ | Simulated |
+| Offline and phone notifications | ❌ | ✅ |
+
+**GitHub Pages:** repo **Settings → Pages → Deploy from branch → `main` / root**. The app is then at `https://<your-username>.github.io/NakhLink/app/`. Open it on a phone and choose **Add to Home Screen**.
+
+**Demo tip:** open **Settings → Demo scenarios** and trigger a red palm weevil detection. Tap the **ع** button at the top to switch to Arabic.
+
+📄 More: [app/README.md](app/README.md) · [docs/data-model.md](docs/data-model.md) · [backend/README.md](backend/README.md) · [docs/expert-review.md](docs/expert-review.md)
 
 ---
 
@@ -292,14 +354,14 @@ flowchart LR
     class S1,S2,S3,S4,S5,S6 stage
 ```
 
-| Stage | Name | Key activities | Output |
-|:-:|---|---|---|
-| **1** | System design | Design the overall system architecture; identify suitable technologies and components | Architecture and component list |
-| **2** | Hardware prototyping | Build electrical and mechanical prototypes using microcontrollers, sensors, wireless communication and custom 3D-printed enclosures | Working AQUA, TERRA and GUARD prototypes |
-| **3** | Software platform | Develop the central application, database and device communication system | App connected to devices |
-| **4** | Intelligence | Investigate and implement AI-powered agricultural analysis and intelligent water management | Vision, recommendations and smart water features |
-| **5** | Integration | Integrate hardware and software into one functional ecosystem | End-to-end working system |
-| **6** | Validation | Test with real users, collect feedback, evaluate environmental benefits, refine | Validated MVP and test report |
+| Stage | Name | Key activities | Output | Status |
+|:-:|---|---|---|---|
+| **1** | System design | Design the overall system architecture; identify suitable technologies and components | Architecture and component list | 🟡 In progress ([data model](docs/data-model.md)) |
+| **2** | Hardware prototyping | Build electrical and mechanical prototypes using microcontrollers, sensors, wireless communication and custom 3D-printed enclosures | Working AQUA, TERRA and GUARD prototypes | ⏳ Planned |
+| **3** | Software platform | Develop the central application, database and device communication system | App connected to devices | 🟢 App, accounts, shared database and Arabic done; device link waits for hardware |
+| **4** | Intelligence | Investigate and implement AI-powered agricultural analysis and intelligent water management | Vision, recommendations and smart water features | 🟡 AI Vision via Claude and dataset collection live; own model next |
+| **5** | Integration | Integrate hardware and software into one functional ecosystem | End-to-end working system | ⏳ Planned |
+| **6** | Validation | Test with real users, collect feedback, evaluate environmental benefits, refine | Validated MVP and test report | ⏳ Planned |
 
 ---
 
@@ -359,23 +421,36 @@ Although NakhLink is designed **primarily for date palm farming in Al Dhafra**, 
 
 ```text
 NakhLink/
-├── README.md          ← you are here
-└── assets/
-    ├── banner.svg     ← project banner
-    ├── ecosystem.svg  ← ecosystem overview figure
-    └── devices.svg    ← hardware family figure
+├── README.md                 ← you are here
+├── package.json              ← npm test
+├── app/                      ← ✅ the NakhLink app (open app/index.html)
+│   ├── index.html, sw.js     ← app shell and offline service worker
+│   ├── css/styles.css
+│   └── js/
+│       ├── i18n.js, lang-ar.js        ← English / Arabic
+│       ├── config.js                  ← devices, metrics, FAO-based thresholds
+│       ├── sim.js                     ← device simulator and alert engine
+│       ├── backend.js                 ← accounts, shared database, AI Vision, photos
+│       ├── data.js                    ← Academy, Market, price guide
+│       ├── notify.js                  ← phone notifications, offline
+│       └── ui.js, screens-*.js, app.js
+├── firmware/
+│   └── guard/                ← ✅ GUARD ESP32-C3 firmware (PlatformIO, USB link)
+├── backend/
+│   ├── README.md             ← how the backend works, push notifications
+│   └── supabase/schema.sql   ← database for self-hosting later
+├── docs/
+│   ├── data-model.md         ← device messages, metrics, alert rules, API
+│   ├── guard-protocol.md     ← GUARD ↔ app USB messages
+│   └── expert-review.md      ← thresholds, sources and sign-off checklist
+├── tests/                    ← simulator, translation and price tests
+└── assets/                   ← banner, figures, screenshots
 ```
 
-As development progresses, we plan to add:
+Coming next:
 
 ```text
-├── hardware/          ← circuits, firmware and 3D enclosure files
-│   ├── aqua/
-│   ├── terra/
-│   └── guard/
-├── app/               ← mobile application source
-├── backend/           ← API, database and AI services
-└── docs/              ← reports, test results and user feedback
+└── hardware/                 ← circuits, firmware and 3D enclosure files (aqua/, terra/, guard/)
 ```
 
 ---

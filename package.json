@@ -1,0 +1,11 @@
+{
+  "name": "nakhlink",
+  "version": "0.2.0",
+  "private": true,
+  "description": "NakhLink: smart agricultural ecosystem for date palm farmers in Al Dhafra",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "keys": "node tests/collect-keys.js"
+  },
+  "license": "UNLICENSED"
+}
